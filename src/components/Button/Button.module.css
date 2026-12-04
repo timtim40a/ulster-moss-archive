@@ -13,3 +13,4 @@
 .button:hover, .button:active { box-shadow: var(--general-shadow); }
 .button:focus-visible { outline: 2px solid var(--accent-lavender); outline-offset: 2px; }
 .onMoss { background: transparent; color: var(--on-accent-moss); border-color: var(--on-accent-moss); }
+.button:disabled { opacity: 0.6; cursor: progress; box-shadow: none; }
