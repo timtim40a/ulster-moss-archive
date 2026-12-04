@@ -11,6 +11,7 @@ export interface ButtonProps {
   type?: "button" | "submit";
   /** Use on the Footer's accent-moss background -- swaps colours to on-accent-moss. */
   onMoss?: boolean;
+  disabled?: boolean;
 }
 
 export function Button({
@@ -20,6 +21,7 @@ export function Button({
   onClick,
   type = "button",
   onMoss = false,
+  disabled = false,
 }: ButtonProps) {
   const className = `${styles.button} button-label${onMoss ? ` ${styles.onMoss}` : ""}`;
   if (href) {
@@ -30,7 +32,7 @@ export function Button({
     );
   }
   return (
-    <button className={className} type={type} onClick={onClick}>
+    <button className={className} type={type} onClick={onClick} disabled={disabled}>
       {children ?? label}
     </button>
   );

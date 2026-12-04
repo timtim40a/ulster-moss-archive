@@ -25,3 +25,6 @@
    here -- a wrapper gives the submit button the same extra nudge away
    from the fields above it. */
 .submitRow { margin-top: var(--space-2); }
+.error { flex-basis: 100%; margin: 0; }
+/* Off-screen rather than display:none, which some bots check for. */
+.honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
